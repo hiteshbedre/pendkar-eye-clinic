@@ -1,0 +1,24 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+claude-prompts.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
